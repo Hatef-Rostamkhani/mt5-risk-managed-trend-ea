@@ -1,0 +1,17 @@
+# MetaEditor build artifacts
+*.ex5
+*.log
+
+# Local Strategy Tester exports
+*.htm
+*.html
+*.xml
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
